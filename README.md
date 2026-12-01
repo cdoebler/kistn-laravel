@@ -5,7 +5,7 @@ Laravel package wrapping [kistn/php-client](https://github.com/cdoebler/kistn-ph
 ## Installation
 
 ```bash
-composer require kistn/laravel
+composer require kistn/laravel-client
 ```
 
 Auto-discovered via `extra.laravel.providers` — no manual registration needed.
