@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a765056f8ecf9a8c8d215e4cdeb0903a",
+    "content-hash": "f4cfe8462fba398a88201b623be3bb0e",
     "packages": [
         {
             "name": "brick/math",
@@ -1076,16 +1076,16 @@
         },
         {
             "name": "kistn/php-client",
-            "version": "v0.1.0",
+            "version": "v0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cdoebler/kistn-php.git",
-                "reference": "8b8312c670eb8581065376e9492a82d7b908a066"
+                "reference": "fa72bc80804a4a0336e82a4465e5cc50792e6092"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cdoebler/kistn-php/zipball/8b8312c670eb8581065376e9492a82d7b908a066",
-                "reference": "8b8312c670eb8581065376e9492a82d7b908a066",
+                "url": "https://api.github.com/repos/cdoebler/kistn-php/zipball/fa72bc80804a4a0336e82a4465e5cc50792e6092",
+                "reference": "fa72bc80804a4a0336e82a4465e5cc50792e6092",
                 "shasum": ""
             },
             "require": {
@@ -1117,10 +1117,10 @@
             "description": "PHP client for the Kistn API",
             "support": {
                 "issues": "https://github.com/cdoebler/kistn-php/issues",
-                "source": "https://github.com/cdoebler/kistn-php/tree/v0.1.0"
+                "source": "https://github.com/cdoebler/kistn-php/tree/v0.2.0"
             },
-            "time": "2026-10-03T13:52:55+00:00",
-            "published-time": "2026-10-03T14:07:02+00:00"
+            "time": "2026-12-16T13:27:30+00:00",
+            "published-time": "2026-12-16T13:35:31+00:00"
         },
         {
             "name": "laravel/framework",
